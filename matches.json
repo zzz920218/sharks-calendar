@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-03T21:34:13Z",
- "generated_at_local": "2026-12-04 05:34:13",
+ "generated_at": "2026-12-04T11:04:11Z",
+ "generated_at_local": "2026-12-04 19:04:11",
  "team": {
   "id": 29125,
   "name": "上海久事",
@@ -351,10 +351,10 @@
    "them_id": 29117,
    "venue": "乌鲁木齐奥体中心体育馆",
    "city": "乌鲁木齐",
-   "status": "scheduled",
-   "us_score": null,
-   "them_score": null,
-   "result": null,
+   "status": "final",
+   "us_score": 0,
+   "them_score": 0,
+   "result": "负",
    "source": "portal",
    "source_url": "https://www.cbaleague.com/data/#/matchDetail/100111019"
   },
