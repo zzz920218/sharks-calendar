@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-07T03:31:56Z",
- "generated_at_local": "2026-12-07 11:31:56",
+ "generated_at": "2026-12-08T07:44:32Z",
+ "generated_at_local": "2026-12-08 15:44:32",
  "team": {
   "id": 29125,
   "name": "上海久事",
@@ -372,12 +372,12 @@
    "us": "上海久事",
    "them": "天津先行者",
    "them_id": 29138,
-   "venue": "东丽体育中心",
+   "venue": "东丽体育馆",
    "city": "天津",
-   "status": "scheduled",
-   "us_score": null,
-   "them_score": null,
-   "result": null,
+   "status": "final",
+   "us_score": 89,
+   "them_score": 91,
+   "result": "负",
    "source": "portal",
    "source_url": "https://www.cbaleague.com/data/#/matchDetail/100110600"
   },
