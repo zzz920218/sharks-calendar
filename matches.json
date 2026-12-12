@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-11T11:35:14Z",
- "generated_at_local": "2026-12-11 19:35:14",
+ "generated_at": "2026-12-12T11:51:56Z",
+ "generated_at_local": "2026-12-12 19:51:56",
  "team": {
   "id": 29125,
   "name": "上海久事",
@@ -421,9 +421,9 @@
    "venue": "山东高速篮球馆",
    "city": "济南",
    "status": "final",
-   "us_score": 0,
-   "them_score": 0,
-   "result": "负",
+   "us_score": 90,
+   "them_score": 85,
+   "result": "胜",
    "source": "portal",
    "source_url": "https://www.cbaleague.com/data/#/matchDetail/100110659"
   },
