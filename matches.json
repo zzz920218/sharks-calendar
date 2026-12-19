@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-18T01:30:12Z",
- "generated_at_local": "2026-12-18 09:30:12",
+ "generated_at": "2026-12-19T01:19:57Z",
+ "generated_at_local": "2026-12-19 09:19:57",
  "team": {
   "id": 29125,
   "name": "上海久事",
@@ -487,12 +487,12 @@
    "us": "上海久事",
    "them": "南京同曦宙光",
    "them_id": 29133,
-   "venue": "江宁乐动力电竞体育馆",
+   "venue": "江宁体育中心体育馆",
    "city": "南京",
-   "status": "scheduled",
-   "us_score": null,
-   "them_score": null,
-   "result": null,
+   "status": "final",
+   "us_score": 104,
+   "them_score": 98,
+   "result": "胜",
    "source": "portal",
    "source_url": "https://www.cbaleague.com/data/#/matchDetail/100110769"
   },
